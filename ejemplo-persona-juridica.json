@@ -1,0 +1,457 @@
+{
+  "datosPersonaJuridica": {
+    "datosGeneralesPJ": {
+      "nombreRazonSocialPJ": "string",  
+      "tipoEntidadPJ": "string",  
+      "claseEntidadPJ": "string",  
+      "tipoIdentificacionPJ": "string",  
+      "numeroIdentificacionPJ": "string",  
+      "codigoPaisConstitucionPJ": "string",  
+      "fechaConstitucionPJ": "date",  
+      "paginaWebPJ": "string",  
+      "telefonoEntidadCodigoPaisPJ": "string",  
+      "telefonoEntidadNumeroPJ": "string",  
+      "tipoSociedadPJ": "string",  
+      "codigoPaisEntidadPJ": "string",  
+      "codigoProvinciaEntidadPJ": "string",  
+      "codigoDistritoEntidadPJ": "string",   
+      "codigoCorregimientoEntidadPJ": "string",  
+      "direccionEntidad1PJ": "string",  
+      "direccionEntidad2PJ": "string",  
+      "direccionEntidad3PJ": "string",  
+      "entidadCotizaEnBolsaPJ": "boolean",    
+      "nombreBolsaPJ": "string",  
+      "nombreContactoPrincipalPJ": "string",  
+      "cargoContactoPrincipalPJ": "string",  
+      "telefonoFijoContactoPrincipalCodigoPaisPJ": "string",  
+      "telefonoFijoContactoPrincipalNumeroPJ": "string",  
+      "telefonoFijoContactoPrincipalExtensionPJ": "string",   
+      "telefonoCelularContactoPrincipalCodigoPaisPJ": "string",   
+      "telefonoCelularContactoPrincipalNumeroPJ": "string",  
+      "correoElectronicoContactoPrincipalPJ": "string" 
+    },
+    "datosRepresentanteLegalPJ": { 
+      "primerNombreRepresentanteLegalPJ": "string",  
+      "segundoNombreRepresentanteLegalPJ": "string",  
+      "primerApellidoRepresentanteLegalPJ": "string",  
+      "segundoApellidoRepresentanteLegalPJ": "string",  
+      "tipoIdentificacionRepresentanteLegalPJ": "string",  
+      "numeroIdentificacionRepresentanteLegalPJ": "string",  
+      "lugarExpedicionIdentificacionRepresentanteLegalPJ": "string",  
+      "fechaExpedicionIdentificacionRepresentanteLegalPJ": "date",  
+      "fechaVencimientoIdentificacionRepresentanteLegalPJ": "date",  
+      "fechaNacimientoRepresentanteLegalPJ": "date",  
+      "codigoPaisNacimientoRepresentanteLegalPJ": "string",  
+      "listaNacionalidadesRepresentanteLegalPJ": [
+        {
+          "codigoPaisNacionalidadRepresentanteLegalPJ": "string"  
+        },
+        {
+          "codigoPaisNacionalidadRepresentanteLegalPJ": "string"  
+        },
+        {
+          "codigoPaisNacionalidadRepresentanteLegalPJ": "string"  
+        }
+      ],
+      "telefonoPersonalRepresentanteLegalCodigoPaisPJ": "string",  
+      "telefonoPersonalRepresentanteLegalNumeroPJ": "string",  
+      "telefonoResidenciaRepresentanteLegalCodigoPaisPJ": "string",  
+      "telefonoResidenciaRepresentanteLegalNumeroPJ": "string",  
+      "correoElectronicoRepresentanteLegalPJ": "string",  
+      "codigoPaisResidenciaRepresentanteLegalPJ": "string",  
+      "codigoProvinciaResidenciaRepresentanteLegalPJ": "string",  
+      "codigoDistritoResidenciaRepresentanteLegalPJ": "string",  
+      "codigoCorregimientoResidenciaRepresentanteLegalPJ": "string",  
+      "direccionResidenciaRepresentanteLegal1PJ": "string",  
+      "direccionResidenciaRepresentanteLegal2PJ": "string",  
+      "direccionResidenciaRepresentanteLegal3PJ": "string",  
+      "codigoPaisTrabajoRepresentanteLegalPJ": "string",  
+      "codigoProvinciaTrabajoRepresentanteLegalPJ": "string",  
+      "codigoDistritoTrabajoRepresentanteLegalPJ": "string",  
+      "codigoCorregimientoTrabajoRepresentanteLegalPJ": "string",  
+      "direccionTrabajoRepresentanteLegal1PJ": "string",  
+      "direccionTrabajoRepresentanteLegal2PJ": "string",  
+      "direccionTrabajoRepresentanteLegal3PJ": "string" 
+    },
+    "datosFinancierosPJ": {
+      "codigoClasificacionPJ": "string",  
+      "codigoActividadEconomicaPJ": "string",  
+      "codigoCINUPJ": "string",  
+      "clasificacionCINUPJ": "string",  
+      "codigoCIIUPJ": "string",  
+      "codigoMonedaPJ": "string",  
+      "tasaCambioPJ": "string",  
+      "fechaCorteInformacionFinancieraPJ": "date",  
+      "ingresoMensualPJ": "string",  
+      "ingresoMensualDolaresPJ": "string",  
+      "otrosIngresosMensualPJ": "string",  
+      "otrosIngresosMensualDolaresPJ": "string",  
+      "totalIngresosMensualPJ": "string",  
+      "totalIngresosMensualDolaresPJ": "string",  
+      "totalGastosMensualPJ": "string",  
+      "totalGastosMensualDolaresPJ": "string",  
+      "utilidadNetaPJ": "string",  
+      "utilidadNetaDolaresPJ": "string", 
+      "totalActivosPJ": "string",  
+      "totalActivosDolaresPJ": "string",  
+      "totalPasivosPJ": "string",  
+      "totalPasivosDolaresPJ": "string",  
+      "patrimonioNetoPJ": "string",  
+      "patrimonioNetoDolaresPJ": "string",  
+      "descripcionOtrosIngresosPJ": "string",  
+      "codigoTamanoEmpresaPJ": "string",  
+      "codigoOrigenFondosPJ": "string",  
+      "codigoPaisOrigenFondosPJ": "string",  
+      "codigoPaisDestinoFondosPJ": "string",  
+      "codigoIndustriaPJ": "string",  
+      "codigoGrupoEconomicoPJ": "string",  
+      "poseeOperacionesInternacionalesPJ": "string",  
+      "estimadoMensualOperacionesInternacionalesPJ": "string",  
+      "listaOperacionesInternacionalesPJ": [ 
+        {
+          "codigoPaisOperacionInternacionalPJ": "string",  
+          "tipoOperacionInternacionalPJ": "string"  
+        },
+        {
+          "codigoPaisOperacionInternacionalPJ": "string",  
+          "tipoOperacionInternacionalPJ": "string"  
+        },
+        {
+          "codigoPaisOperacionInternacionalPJ": "string",  
+          "tipoOperacionInternacionalPJ": "string"   
+        },
+        {
+          "codigoPaisOperacionInternacionalPJ": "string",  
+          "tipoOperacionInternacionalPJ": "string"  
+        },
+        {
+          "codigoPaisOperacionInternacionalPJ": "string",  
+          "tipoOperacionInternacionalPJ": "string"  
+        }
+      ],
+      "poseeProductosExteriorPJ": "string", 
+      "listaProductosExteriorPJ": [
+        {
+          "tipoProductoExteriorPJ": "string", 
+          "entidadProductoExteriorPJ": "string",
+          "codigoPaisProductoExteriorPJ": "string", 
+          "codigoMonedaProductoExteriorPJ": "string"
+        },
+        {
+          "tipoProductoExteriorPJ": "string",
+          "entidadProductoExteriorPJ": "string",
+          "codigoPaisProductoExteriorPJ": "string", 
+          "codigoMonedaProductoExteriorPJ": "string"
+        },
+        {
+          "tipoProductoExteriorPJ": "string",
+          "entidadProductoExteriorPJ": "string",
+          "codigoPaisProductoExteriorPJ": "string", 
+          "codigoMonedaProductoExteriorPJ": "string"
+        }
+      ]
+    },
+    "datosRegulatoriosPJ": { 
+      "datosRegulatoriosPEPPJ": {
+        "tieneRelacionPEPPJ": "boolean", 
+        "codigoRelacionPEPPJ": "string" 
+      },
+      "datosRegulatoriosRecursosPublicosPJ": {
+        "manejaRecursosPublicosPJ": "boolean", 
+        "manejaRecursosPublicosCampanasPoliticasPJ": "boolean"  
+      },
+      "datosRegulatoriosFATCAPJ": {
+        "reportadoFATCAPJ": "boolean",  
+        "tributaFiscalmenteUSAFATCAPJ": "boolean",
+        "TINFATCAPJ": "string",
+        "vigiladaSuperFACTCAPJ": "boolean",
+        "GIINFATCAPJ": "string"
+      },
+      "datosRegulatoriosCRSPJ": { 
+        "listaCRSPJ": [ 
+          {
+            "codigoPaisCRSPJ": "string", 
+            "numeroIdentificacionTributariaCRSPJ": "string"  
+          },
+          {
+            "codigoPaisCRSPJ": "string",
+            "numeroIdentificacionTributariaCRSPJ": "string"  
+          },
+          {
+            "codigoPaisCRSPJ": "string",
+            "numeroIdentificacionTributariaCRSPJ": "string"  
+          }
+        ]
+      },
+      "datosRegulatoriosZonaFrancaPJ": {
+        "negocioEnZonaFrancaPJ": "boolean", 
+        "listaNegocioZonaFrancaPJ": [ 
+          {
+            "codigoPaisZonaFrancaPJ": "string" 
+          },
+          {
+            "codigoPaisZonaFrancaPJ": "string" 
+          },
+          {
+            "codigoPaisZonaFrancaPJ": "string"
+          }
+        ]
+      }
+    },
+    "datosAccionistasPJ": { 
+      "listaAccionistasPJ": [
+        {
+          "tipoRegistroAccionistaPJ": "string",
+          "nivelAccionistaPJ": "string", 
+          "numeroAccionistaPJ": "string", 
+          "nivelSocioRelacionadoAccionistaPJ": "string", 
+          "numeroSocioRelacionadoAccionistaPJ": "string", 
+          "codigoTipoIdentificacionAccionistaPJ": "string", 
+          "numeroIdentificacionAccionistaPJ": "string", 
+          "primerNombreAccionistaPJ": "string", 
+          "segundoNombreAccionistaPJ": "string",
+          "primerApellidoAccionistaPJ": "string", 
+          "segundoApellidoAccionistaPJ": "string", 
+          "razonSocialAccionistaPJ": "string",  
+          "porcentajeParticipacionAccionistaPJ": "string", 
+          "sujetoTributacionFiscalUSAAccionistaPJ": "boolean",  
+          "TINAccionistaPJ": "string", 
+          "codigoPaisResidenciaFiscalAccionistaPJ": "string", 
+          "TINOtroAccionistaPJ": "string", 
+          "codigoPaisNacionalidadAccionistaPJ": "string", 
+          "esPEPAccionistaPJ": "boolean" 
+        }
+      ]
+    },
+    "datosDirectivaPJ": { 
+      "listaDirectivaPJ": [
+        {
+          "codigoTipoIdentificacionDirectivaPJ": "string", 
+          "numeroIdentificacionDirectivaPJ": "string", 
+          "codigoPaisIdentificacionDirectivaPJ": "string", 
+          "primerNombreDirectivaPJ": "string",
+          "segundoNombreDirectivaPJ": "string", 
+          "primerApellidoDirectivaPJ": "string", 
+          "segundoApellidoDirectivaPJ": "string", 
+          "nombreLegalDirectivaPJ": "string", 
+          "codigoRolDirectivaPJ": "string" 
+        }
+      ]
+    },
+    "datosControlantesPJ": {
+      "esFilialSubsidiariaPJ": "boolean", 
+      "tieneJuntaDirectivaPrincipalSuplentePJ": "boolean", 
+      "tienePresidenteGerenteGeneralPJ": "boolean", 
+      "tieneRepresentanteLegalPJ": "boolean", 
+      "listaControlantesPJ":[
+        {
+          "numeroControlantePJ": "string", 
+          "codigoTipoControlantePJ": "string", 
+          "codigoTipoIdentificacionControlantePJ": "string", 
+          "numeroIdentificacionControlantePJ": "string", 
+          "primerNombreControlantePJ": "string", 
+          "segundoNombreControlantePJ": "string", 
+          "primerApellidoControlantePJ": "string",
+          "segundoApellidoControlantePJ": "string", 
+          "esRepresentanteLegalOrganizacionInternacionalPJ": "boolean", 
+          "sujetoTributacionFiscalUSAControlantePJ": "boolean", 
+          "codigoPaisNacionalidadControlantePJ": "string", 
+          "codigoPaisResidenciaFiscalControlantePJ": "string", 
+          "esPEPControlantePJ": "boolean", 
+          "cargoPEPControlantePJ": "string", 
+          "TINControlantePJ": "string" 
+        }
+      ]
+    },
+    "datosReferenciasBancariasPJ": { 
+      "listaReferenciasBancariasPJ": [ 
+        {
+          "nombreBancoReferenciaBancariaPJ": "string", 
+          "tipoProductoReferenciaBancariaPJ": "string", 
+          "tiempoRelacionReferenciaBancariaPJ": "string" 
+        },
+        {
+          "nombreBancoReferenciaBancariaPJ": "string", 
+          "tipoProductoReferenciaBancariaPJ": "string", 
+          "tiempoRelacionReferenciaBancariaPJ": "string" 
+        },
+        {
+          "nombreBancoReferenciaBancariaPJ": "string", 
+          "tipoProductoReferenciaBancariaPJ": "string", 
+          "tiempoRelacionReferenciaBancariaPJ": "string" 
+        },
+        {
+          "nombreBancoReferenciaBancariaPJ": "string", 
+          "tipoProductoReferenciaBancariaPJ": "string", 
+          "tiempoRelacionReferenciaBancariaPJ": "string" 
+        },
+        {
+          "nombreBancoReferenciaBancariaPJ": "string", 
+          "tipoProductoReferenciaBancariaPJ": "string", 
+          "tiempoRelacionReferenciaBancariaPJ": "string" 
+        },
+        {
+          "nombreBancoReferenciaBancariaPJ": "string", 
+          "tipoProductoReferenciaBancariaPJ": "string", 
+          "tiempoRelacionReferenciaBancariaPJ": "string" 
+        },
+        {
+          "nombreBancoReferenciaBancariaPJ": "string", 
+          "tipoProductoReferenciaBancariaPJ": "string", 
+          "tiempoRelacionReferenciaBancariaPJ": "string" 
+        },
+        {
+          "nombreBancoReferenciaBancariaPJ": "string", 
+          "tipoProductoReferenciaBancariaPJ": "string", 
+          "tiempoRelacionReferenciaBancariaPJ": "string" 
+        },
+        {
+          "nombreBancoReferenciaBancariaPJ": "string", 
+          "tipoProductoReferenciaBancariaPJ": "string", 
+          "tiempoRelacionReferenciaBancariaPJ": "string" 
+        },
+        {
+          "nombreBancoReferenciaBancariaPJ": "string", 
+          "tipoProductoReferenciaBancariaPJ": "string", 
+          "tiempoRelacionReferenciaBancariaPJ": "string" 
+        }
+      ]
+    },
+    "datosReferenciasComercialesPJ": { 
+      "listaReferenciasComercialesPJ": [ 
+        {
+          "entidadReferenciaComercialPJ": "string", 
+          "direccionReferenciaComercial1PJ": "string", 
+          "direccionReferenciaComercial2PJ": "string", 
+          "direccionReferenciaComercial3PJ": "string", 
+          "telefonoReferenciaComercialCodigoPaisPJ": "string",
+          "telefonoReferenciaComercialNumeroPJ": "string", 
+          "tiempoRelacionReferenciaComercialPJ": "string", 
+          "tipoRelacionReferenciaComercialPJ": "string" 
+        },
+        {
+          "entidadReferenciaComercialPJ": "string", 
+          "direccionReferenciaComercial1PJ": "string", 
+          "direccionReferenciaComercial2PJ": "string", 
+          "direccionReferenciaComercial3PJ": "string", 
+          "telefonoReferenciaComercialCodigoPaisPJ": "string",
+          "telefonoReferenciaComercialNumeroPJ": "string", 
+          "tiempoRelacionReferenciaComercialPJ": "string", 
+          "tipoRelacionReferenciaComercialPJ": "string" 
+        },
+        {
+          "entidadReferenciaComercialPJ": "string", 
+          "direccionReferenciaComercial1PJ": "string", 
+          "direccionReferenciaComercial2PJ": "string", 
+          "direccionReferenciaComercial3PJ": "string", 
+          "telefonoReferenciaComercialCodigoPaisPJ": "string",
+          "telefonoReferenciaComercialNumeroPJ": "string", 
+          "tiempoRelacionReferenciaComercialPJ": "string", 
+          "tipoRelacionReferenciaComercialPJ": "string" 
+        },
+        {
+          "entidadReferenciaComercialPJ": "string", 
+          "direccionReferenciaComercial1PJ": "string", 
+          "direccionReferenciaComercial2PJ": "string", 
+          "direccionReferenciaComercial3PJ": "string", 
+          "telefonoReferenciaComercialCodigoPaisPJ": "string",
+          "telefonoReferenciaComercialNumeroPJ": "string", 
+          "tiempoRelacionReferenciaComercialPJ": "string", 
+          "tipoRelacionReferenciaComercialPJ": "string" 
+        },
+        {
+          "entidadReferenciaComercialPJ": "string", 
+          "direccionReferenciaComercial1PJ": "string", 
+          "direccionReferenciaComercial2PJ": "string", 
+          "direccionReferenciaComercial3PJ": "string", 
+          "telefonoReferenciaComercialCodigoPaisPJ": "string",
+          "telefonoReferenciaComercialNumeroPJ": "string", 
+          "tiempoRelacionReferenciaComercialPJ": "string", 
+          "tipoRelacionReferenciaComercialPJ": "string" 
+        },
+        {
+          "entidadReferenciaComercialPJ": "string", 
+          "direccionReferenciaComercial1PJ": "string", 
+          "direccionReferenciaComercial2PJ": "string", 
+          "direccionReferenciaComercial3PJ": "string", 
+          "telefonoReferenciaComercialCodigoPaisPJ": "string",
+          "telefonoReferenciaComercialNumeroPJ": "string", 
+          "tiempoRelacionReferenciaComercialPJ": "string", 
+          "tipoRelacionReferenciaComercialPJ": "string" 
+        },
+        {
+          "entidadReferenciaComercialPJ": "string", 
+          "direccionReferenciaComercial1PJ": "string", 
+          "direccionReferenciaComercial2PJ": "string", 
+          "direccionReferenciaComercial3PJ": "string", 
+          "telefonoReferenciaComercialCodigoPaisPJ": "string",
+          "telefonoReferenciaComercialNumeroPJ": "string", 
+          "tiempoRelacionReferenciaComercialPJ": "string", 
+          "tipoRelacionReferenciaComercialPJ": "string" 
+        },
+        {
+          "entidadReferenciaComercialPJ": "string", 
+          "direccionReferenciaComercial1PJ": "string", 
+          "direccionReferenciaComercial2PJ": "string", 
+          "direccionReferenciaComercial3PJ": "string", 
+          "telefonoReferenciaComercialCodigoPaisPJ": "string",
+          "telefonoReferenciaComercialNumeroPJ": "string", 
+          "tiempoRelacionReferenciaComercialPJ": "string", 
+          "tipoRelacionReferenciaComercialPJ": "string" 
+        },
+        {
+          "entidadReferenciaComercialPJ": "string", 
+          "direccionReferenciaComercial1PJ": "string", 
+          "direccionReferenciaComercial2PJ": "string", 
+          "direccionReferenciaComercial3PJ": "string", 
+          "telefonoReferenciaComercialCodigoPaisPJ": "string",
+          "telefonoReferenciaComercialNumeroPJ": "string", 
+          "tiempoRelacionReferenciaComercialPJ": "string", 
+          "tipoRelacionReferenciaComercialPJ": "string" 
+        },
+        {
+          "entidadReferenciaComercialPJ": "string", 
+          "direccionReferenciaComercial1PJ": "string", 
+          "direccionReferenciaComercial2PJ": "string", 
+          "direccionReferenciaComercial3PJ": "string", 
+          "telefonoReferenciaComercialCodigoPaisPJ": "string",
+          "telefonoReferenciaComercialNumeroPJ": "string", 
+          "tiempoRelacionReferenciaComercialPJ": "string", 
+          "tipoRelacionReferenciaComercialPJ": "string" 
+        }
+      ]
+    },
+    "datosExclusivosBancoPJ": {
+      "codigoOficialPJ": "string", 
+      "idOficialPJ": "string", 
+      "codigoOficinaOficialPJ": "string", 
+      "codigoVendedorPJ": "string", 
+      "idVenderdorPJ": "string",
+      "codigoOficinaVendedorPJ": "string", 
+      "codigoReferidorPJ": "string",
+      "idReferidorPJ": "string", 
+      "codigoOficinaReferidorPJ": "string",
+      "tipoReferenciaPJ": "string", 
+      "nombreReferenciaPJ": "string", 
+      "presentaReporteNegativoPJ": "boolean", 
+      "nombreValidadorPJ": "string", 
+      "fechaValidacionPJ": "date",  
+      "nivelDeRiesgoPJ": "string", 
+      "segmentoPJ": "string", 
+      "subSegmentoPJ": "string", 
+      "canalVinculacionPJ": "string",
+      "presentaReferenciasNegativasAPCPJ": "string",  
+      "codigoCalificacionPJ": "string", 
+      "codigoRiesgoPJ": "string",
+      "oficinaPJ": "string", 
+      "cedulaVendedorPJ": "string",  
+      "codigoOficialDePesosPJ": "string",  
+      "regionPJ": "string", 
+      "sucursalPJ": "string", 
+      "estadoClientePJ": "string", 
+      "tipoClientePJ": "string",
+      "nivelConsultaPJ": "string", 
+      "codigoGrupoPJ": "string"
+    }
+  }
+}

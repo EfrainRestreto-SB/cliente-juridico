@@ -1,0 +1,137 @@
+{
+  "datosPersonaJuridica": {
+    "datosGeneralesPJ": {
+      "nombreRazonSocialPJ": "EMPRESA EJEMPLO S.A.S.",
+      "tipoEntidadPJ": "SAS",
+      "claseEntidadPJ": "PRIVADA",
+      "tipoIdentificacionPJ": "NIT",
+      "numeroIdentificacionPJ": "900123456",
+      "codigoPaisConstitucionPJ": "CO",
+      "fechaConstitucionPJ": "2020-01-15",
+      "paginaWebPJ": "www.ejemplo.com",
+      "telefonoEntidadCodigoPaisPJ": "57",
+      "telefonoEntidadNumeroPJ": "3001234567",
+      "codigoPaisEntidadPJ": "CO",
+      "direccionEntidad1PJ": "Calle 123 #45-67",
+      "nombreContactoPrincipalPJ": "Juan Carlos Perez",
+      "cargoContactoPrincipalPJ": "Gerente General",
+      "correoElectronicoContactoPrincipalPJ": "gerencia@ejemplo.com"
+    },
+    "datosRepresentanteLegalPJ": {
+      "primerNombreRepresentanteLegalPJ": "Juan",
+      "primerApellidoRepresentanteLegalPJ": "Perez",
+      "tipoIdentificacionRepresentanteLegalPJ": "CC",
+      "numeroIdentificacionRepresentanteLegalPJ": "12345678",
+      "fechaNacimientoRepresentanteLegalPJ": "1980-05-15",
+      "codigoPaisNacimientoRepresentanteLegalPJ": "CO",
+      "telefonoPersonalRepresentanteLegalNumeroPJ": "3009876543",
+      "correoElectronicoRepresentanteLegalPJ": "juan.perez@ejemplo.com",
+      "codigoPaisResidenciaRepresentanteLegalPJ": "CO",
+      "direccionResidenciaRepresentanteLegal1PJ": "Carrera 50 #25-30"
+    },
+    "datosFinancierosPJ": {
+      "codigoActividadEconomicaPJ": "6201",
+      "codigoCIIUPJ": "6201",
+      "ingresoMensualPJ": "50000000",
+      "totalIngresosMensualPJ": "50000000",
+      "totalGastosMensualPJ": "30000000",
+      "utilidadNetaPJ": "20000000",
+      "totalActivosPJ": "200000000",
+      "totalPasivosPJ": "80000000",
+      "patrimonioNetoPJ": "120000000",
+      "codigoTamanoEmpresaPJ": "MEDIANA"
+    },
+    "datosRegulatoriosPJ": {
+      "datosRegulatoriosPEPPJ": {
+        "tieneRelacionPEPPJ": false
+      },
+      "datosRegulatoriosRecursosPublicosPJ": {
+        "manejaRecursosPublicosPJ": false,
+        "manejaRecursosPublicosCampanasPoliticasPJ": false
+      },
+      "datosRegulatoriosFATCAPJ": {
+        "reportadoFATCAPJ": false,
+        "tributaFiscalmenteUSAFATCAPJ": false
+      }
+    },
+    "datosAccionistasPJ": {
+      "listaAccionistasPJ": [
+        {
+          "primerNombreAccionistaPJ": "Maria",
+          "primerApellidoAccionistaPJ": "Gonzalez",
+          "codigoTipoIdentificacionAccionistaPJ": "CC",
+          "numeroIdentificacionAccionistaPJ": "87654321",
+          "porcentajeParticipacionAccionistaPJ": "60.0",
+          "esPEPAccionistaPJ": false
+        },
+        {
+          "primerNombreAccionistaPJ": "Carlos",
+          "primerApellidoAccionistaPJ": "Rodriguez",
+          "codigoTipoIdentificacionAccionistaPJ": "CC",
+          "numeroIdentificacionAccionistaPJ": "11223344",
+          "porcentajeParticipacionAccionistaPJ": "40.0",
+          "esPEPAccionistaPJ": false
+        }
+      ]
+    },
+    "datosDirectivaPJ": {
+      "listaDirectivaPJ": [
+        {
+          "codigoTipoIdentificacionDirectivaPJ": "CC",
+          "numeroIdentificacionDirectivaPJ": "12345678",
+          "primerNombreDirectivaPJ": "Juan",
+          "primerApellidoDirectivaPJ": "Perez",
+          "codigoRolDirectivaPJ": "GERENTE_GENERAL"
+        }
+      ]
+    },
+    "datosControlantesPJ": {
+      "esFilialSubsidiariaPJ": false,
+      "tieneJuntaDirectivaPrincipalSuplentePJ": true,
+      "tienePresidenteGerenteGeneralPJ": true,
+      "tieneRepresentanteLegalPJ": true,
+      "listaControlantesPJ": [
+        {
+          "numeroControlantePJ": "1",
+          "codigoTipoControlantePJ": "DIRECTO",
+          "codigoTipoIdentificacionControlantePJ": "CC",
+          "numeroIdentificacionControlantePJ": "87654321",
+          "primerNombreControlantePJ": "Maria",
+          "primerApellidoControlantePJ": "Gonzalez",
+          "esPEPControlantePJ": false
+        }
+      ]
+    },
+    "datosReferenciasBancariasPJ": {
+      "listaReferenciasBancariasPJ": [
+        {
+          "nombreBancoReferenciaBancariaPJ": "BANCO_EJEMPLO",
+          "tipoProductoReferenciaBancariaPJ": "CUENTA_CORRIENTE",
+          "tiempoRelacionReferenciaBancariaPJ": "5_AÑOS"
+        }
+      ]
+    },
+    "datosReferenciasComercialesPJ": {
+      "listaReferenciasComercialesPJ": [
+        {
+          "entidadReferenciaComercialPJ": "PROVEEDOR ABC S.A.",
+          "direccionReferenciaComercial1PJ": "Av. Principal 123",
+          "telefonoReferenciaComercialNumeroPJ": "3001111111",
+          "tiempoRelacionReferenciaComercialPJ": "3_AÑOS",
+          "tipoRelacionReferenciaComercialPJ": "PROVEEDOR"
+        }
+      ]
+    },
+    "datosExclusivosBancoPJ": {
+      "codigoOficialPJ": "OF001",
+      "idOficialPJ": "12345",
+      "codigoVendedorPJ": "VE001",
+      "segmentoPJ": "EMPRESARIAL",
+      "nivelDeRiesgoPJ": "MEDIO",
+      "oficinaPJ": "001",
+      "regionPJ": "BOGOTA",
+      "estadoClientePJ": "ACTIVO",
+      "tipoClientePJ": "NUEVO"
+    }
+  }
+}

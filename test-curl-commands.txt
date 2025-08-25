@@ -1,0 +1,22 @@
+# Comandos curl para probar el servicio
+
+# 1. Probar endpoint de persona jurídica con JSON complejo
+curl -X POST http://localhost:8080/persona-juridica/process ^
+  -H "Content-Type: application/json" ^
+  -d @ejemplo-persona-juridica.json
+
+# 2. Probar endpoint de persona jurídica con JSON simple
+curl -X POST http://localhost:8080/persona-juridica/process ^
+  -H "Content-Type: application/json" ^
+  -d @ejemplo-simple-persona-juridica.json
+
+# 3. Probar endpoint de account (más simple)
+curl -X POST http://localhost:8080/account/process ^
+  -H "Content-Type: application/json" ^
+  -d "{\"accountNumber\":\"123456\",\"accountType\":\"SAVINGS\"}"
+
+# 4. Verificar que el servicio está activo
+curl -X GET http://localhost:8080/actuator/health
+
+# 5. Probar con curl en una sola línea (JSON directo)
+curl -X POST http://localhost:8080/persona-juridica/process -H "Content-Type: application/json" -d "{\"datosPersonaJuridica\":{\"datosGeneralesPJ\":{\"nombreRazonSocialPJ\":\"Empresa de Prueba S.A.\",\"tipoIdentificacionPJ\":\"NIT\",\"numeroIdentificacionPJ\":\"900123456-1\"}}}"

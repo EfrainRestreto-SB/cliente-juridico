@@ -1,0 +1,86 @@
+{
+  "info": {
+    "name": "Cliente Jurídico API",
+    "description": "API para procesamiento de datos de clientes jurídicos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8081",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/accounts/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "accounts", "health"]
+        },
+        "description": "Verifica que el API esté funcionando correctamente"
+      },
+      "response": []
+    },
+    {
+      "name": "Procesar Cliente Jurídico - Completo",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": \"USER001\",\n  \"program\": \"JURIDICO\",\n  \"timeDate\": \"20250811142500\",\n  \"screenCode\": \"JUR01\",\n  \"operationCode\": \"CRE01\",\n  \"entidad\": {\n    \"usoInternoIbs\": \"S\",\n    \"empresaCotizaEnBolsa\": \"EMPRESAX\",\n    \"tipoIdentificacion\": \"NIT\",\n    \"flagLenguaje\": \"S\",\n    \"tipoCliente\": \"J\",\n    \"tipoEntidad\": \"SOCIEDAD\",\n    \"numeroCliente\": \"123456789\",\n    \"claseEntidad\": \"RESPONSABILIDAD_LTDA\",\n    \"nivelRiesgo\": \"BAJO\",\n    \"nombreRazonSocial\": \"EMPRESA EJEMPLO SOCIEDAD LIMITADA\",\n    \"direccion1\": \"CARRERA 15 # 93-45 OFICINA 501\",\n    \"direccion2\": \"CENTRO EMPRESARIAL TORRES DEL NORTE\",\n    \"direccion3\": \"CHAPINERO BOGOTA DC\",\n    \"numeroIdentificacion\": \"9001234567\",\n    \"telefonoEntidad\": \"6013456789\",\n    \"correoElectronico\": \"contacto@empresaejemplo.com.co\",\n    \"detallesIngresosNoOperacionales\": \"INVERSIONES Y RENDIMIENTOS\",\n    \"codigoNegocios\": \"4511\",\n    \"origenRecursos\": \"LICI\"\n  },\n  \"representanteLegal\": {\n    \"nombre\": \"CARLOS ANDRES RODRIGUEZ MARTINEZ\",\n    \"direccion\": \"CALLE 85 # 20-15 APARTAMENTO 301\",\n    \"numeroIdentificacion\": \"79123456789\",\n    \"fechaExpedicionDia\": \"15\",\n    \"fechaExpedicionMes\": \"03\",\n    \"fechaExpedicionAnio\": \"2010\",\n    \"telefonoCelular\": \"3201234567\",\n    \"telefonoFijo\": \"6012345678\",\n    \"correoElectronico\": \"carlos.rodriguez@empresaejemplo.com.co\",\n    \"direccionTrabajo1\": \"CARRERA 15 # 93-45 OFICINA 501\",\n    \"direccionTrabajo2\": \"CENTRO EMPRESARIAL TORRES DEL NORTE\",\n    \"direccionTrabajo3\": \"CHAPINERO BOGOTA DC\",\n    \"fechaNacimientoDia\": \"22\",\n    \"fechaNacimientoMes\": \"07\",\n    \"fechaNacimientoAnio\": \"1985\",\n    \"primerNombre\": \"CARLOS ANDRES\",\n    \"primerApellido\": \"RODRIGUEZ\",\n    \"descripcionActividadEconomica\": \"ADMINISTRACION EMPRESARIAL\",\n    \"paisNacimiento\": \"CO\",\n    \"paisTrabajo\": \"COLOMBIA\"\n  },\n  \"informacionFinanciera\": {\n    \"fechaCorteDia\": \"31\",\n    \"fechaCorteMes\": \"12\",\n    \"fechaCorteAnio\": \"2024\",\n    \"ingresoMensual\": 50000000.00\n  },\n  \"relacionPep\": {\n    \"relacionConPep\": \"N\",\n    \"codigoRelacionPep\": \"\"\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/accounts/process",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "accounts", "process"]
+        },
+        "description": "Procesa los datos completos de un cliente jurídico y genera la trama RPG"
+      },
+      "response": []
+    },
+    {
+      "name": "Procesar Cliente Jurídico - Mínimo",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": \"TEST001\",\n  \"program\": \"JURIDICO\",\n  \"timeDate\": \"20250811120000\",\n  \"screenCode\": \"JUR01\",\n  \"operationCode\": \"CRE01\",\n  \"entidad\": {\n    \"tipoIdentificacion\": \"NIT\",\n    \"tipoCliente\": \"J\",\n    \"numeroIdentificacion\": \"1234567890\",\n    \"nombreRazonSocial\": \"EMPRESA TEST\",\n    \"direccion1\": \"DIRECCION TEST\"\n  },\n  \"representanteLegal\": {\n    \"nombre\": \"JUAN PEREZ\",\n    \"numeroIdentificacion\": \"12345678\"\n  },\n  \"informacionFinanciera\": {\n    \"ingresoMensual\": 1000000.00\n  },\n  \"relacionPep\": {\n    \"relacionConPep\": \"N\"\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/accounts/process",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "accounts", "process"]
+        },
+        "description": "Procesa los datos mínimos requeridos de un cliente jurídico"
+      },
+      "response": []
+    }
+  ]
+}

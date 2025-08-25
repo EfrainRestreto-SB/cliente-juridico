@@ -1,0 +1,35 @@
+# Comandos para probar el servicio - ACTUALIZADOS con rutas correctas
+
+## Para PowerShell (recomendado):
+
+# 1. Probar con JSON simple directamente
+Invoke-RestMethod -Uri "http://localhost:8080/api/persona-juridica/process" -Method Post -ContentType "application/json" -Body '{"datosPersonaJuridica":{"datosGeneralesPJ":{"nombreRazonSocialPJ":"Empresa Test","numeroIdentificacionPJ":"123456789"}}}'
+
+# 2. Probar con archivo JSON simple
+Invoke-RestMethod -Uri "http://localhost:8080/api/persona-juridica/process" -Method Post -ContentType "application/json" -InFile "ejemplo-simple-persona-juridica.json"
+
+# 3. Verificar estado del servicio
+Invoke-RestMethod -Uri "http://localhost:8080/api/persona-juridica/health" -Method Get
+
+# 4. Probar con archivo JSON complejo (puede dar error de validación)
+Invoke-RestMethod -Uri "http://localhost:8080/api/persona-juridica/process" -Method Post -ContentType "application/json" -InFile "ejemplo-persona-juridica.json"
+
+## Para curl real (si tienes curl.exe instalado):
+
+# 1. JSON simple
+curl.exe -X POST "http://localhost:8080/api/persona-juridica/process" -H "Content-Type: application/json" -d "{\"datosPersonaJuridica\":{\"datosGeneralesPJ\":{\"nombreRazonSocialPJ\":\"Empresa Test\",\"numeroIdentificacionPJ\":\"123456789\"}}}"
+
+# 2. Con archivo JSON
+curl.exe -X POST "http://localhost:8080/api/persona-juridica/process" -H "Content-Type: application/json" -d @ejemplo-simple-persona-juridica.json
+
+# 3. Health check
+curl.exe -X GET "http://localhost:8080/api/persona-juridica/health"
+
+## Respuesta esperada:
+# El servicio retorna una trama RPG con los datos procesados
+# Ejemplo: === TRAMA RPG PERSONA JURIDICA === RAZON SOCIAL: Empresa Test ...
+
+## Puertos y rutas:
+# - Servidor: http://localhost:8080
+# - Endpoint principal: /api/persona-juridica/process (POST)
+# - Health check: /api/persona-juridica/health (GET)

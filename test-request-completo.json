@@ -1,0 +1,60 @@
+{
+  "userId": "USER001",
+  "program": "JURIDICO",
+  "timeDate": "20250811142500",
+  "screenCode": "JUR01",
+  "operationCode": "CRE01",
+  "entidad": {
+    "usoInternoIbs": "S",
+    "empresaCotizaEnBolsa": "EMPRESAX",
+    "tipoIdentificacion": "NIT",
+    "flagLenguaje": "S",
+    "tipoCliente": "J",
+    "tipoEntidad": "SOCIEDAD",
+    "numeroCliente": "123456789",
+    "claseEntidad": "RESPONSABILIDAD_LTDA",
+    "nivelRiesgo": "BAJO",
+    "nombreRazonSocial": "EMPRESA EJEMPLO SOCIEDAD LIMITADA",
+    "direccion1": "CARRERA 15 # 93-45 OFICINA 501",
+    "direccion2": "CENTRO EMPRESARIAL TORRES DEL NORTE",
+    "direccion3": "CHAPINERO BOGOTA DC",
+    "numeroIdentificacion": "9001234567",
+    "telefonoEntidad": "6013456789",
+    "correoElectronico": "contacto@empresaejemplo.com.co",
+    "detallesIngresosNoOperacionales": "INVERSIONES Y RENDIMIENTOS",
+    "codigoNegocios": "4511",
+    "origenRecursos": "LICI"
+  },
+  "representanteLegal": {
+    "nombre": "CARLOS ANDRES RODRIGUEZ MARTINEZ",
+    "direccion": "CALLE 85 # 20-15 APARTAMENTO 301",
+    "numeroIdentificacion": "79123456789",
+    "fechaExpedicionDia": "15",
+    "fechaExpedicionMes": "03",
+    "fechaExpedicionAnio": "2010",
+    "telefonoCelular": "3201234567",
+    "telefonoFijo": "6012345678",
+    "correoElectronico": "carlos.rodriguez@empresaejemplo.com.co",
+    "direccionTrabajo1": "CARRERA 15 # 93-45 OFICINA 501",
+    "direccionTrabajo2": "CENTRO EMPRESARIAL TORRES DEL NORTE",
+    "direccionTrabajo3": "CHAPINERO BOGOTA DC",
+    "fechaNacimientoDia": "22",
+    "fechaNacimientoMes": "07",
+    "fechaNacimientoAnio": "1985",
+    "primerNombre": "CARLOS ANDRES",
+    "primerApellido": "RODRIGUEZ",
+    "descripcionActividadEconomica": "ADMINISTRACION EMPRESARIAL",
+    "paisNacimiento": "CO",
+    "paisTrabajo": "COLOMBIA"
+  },
+  "informacionFinanciera": {
+    "fechaCorteDia": "31",
+    "fechaCorteMes": "12",
+    "fechaCorteAnio": "2024",
+    "ingresoMensual": 50000000.00
+  },
+  "relacionPep": {
+    "relacionConPep": "N",
+    "codigoRelacionPep": ""
+  }
+}
